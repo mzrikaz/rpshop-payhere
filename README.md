@@ -56,4 +56,4 @@ Only administrators can change the PayHere settings. Staff who can edit shop ord
 **Can I capture only part of a held payment?** Yes, up to the authorized amount, once. The rest goes back to the customer.
 
 ## Licence
-MIT. See LICENSE. The icon (icon.svg) is based on Lucide's credit-card icon (ISC licence); its notice is in LICENSE. PayHere is a trademark of its owner; this plugin is not made by PayHere.
+MIT. See LICENSE. The icon is the PayHere logo, a trademark of its owner, shown only to name the service this plugin connects to; it is not covered by the MIT licence. This plugin is not made or endorsed by PayHere.

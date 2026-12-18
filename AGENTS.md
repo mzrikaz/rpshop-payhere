@@ -39,6 +39,8 @@ Native rewrite of WooCommerce's "PayHere Payment Gateway" 2.4.6 features (GPL so
 - Merchant domain: PayHere only accepts payments from approved domains; the owner adds this site's domain in the PayHere account.
 
 ## Changelog
+- 0.4.4: icon.png replaced with the owner's 256x256 PayHere logo (sharp at the directory's 256 px). No code change.
+- 0.4.3 (owner 2026-12-18): directory icon is now icon.png, the PayHere logo the owner supplied (128x128; the directory crops/resizes to 256 WebP); icon.svg (Lucide) removed with its ISC notice. LICENSE and README say the logo is PayHere's trademark, outside the MIT licence. No code change.
 - 0.4.2 (directory listing): README.md (owner-facing: features, setup, privacy, stored data, permissions, FAQ), LICENSE (MIT + Lucide ISC notice), icon.svg (Lucide credit-card on #1f3a34, family style as rp-shop), screenshot.webp (checkout with PayHere selected). No code change. check_project still reports the stale installed lib/config.js (hidden from agents, unused since 0.3.1): the owner checks the Publish file list for it.
 - 0.4.1: plugin.json "takes_over": ["payhere-payment-gateway"] (the WooCommerce PayHere plugin's slug) declares the drop-in. `options` kept for now: the docs don't say whether woocommerce_payhere_settings counts as that plugin's (it could count as WooCommerce's), and losing it would flip unsaved sandbox/onsite/enabled defaults. Drop `options` only after a test install shows rpshop_payhere_status unchanged and no refused-option log lines.
 - 0.4.0: hold on card (payment_action authorization, /pay/authorize, popup authorize, notify status 3), capture from rp-shop's order screen (app_id/app_secret, network permission).
