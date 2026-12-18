@@ -39,6 +39,8 @@ Native rewrite of WooCommerce's "PayHere Payment Gateway" 2.4.6 features (GPL so
 - Merchant domain: PayHere only accepts payments from approved domains; the owner adds this site's domain in the PayHere account.
 
 ## Changelog
+(Owner-facing history: CHANGELOG.md; keep both current.)
+- 0.4.5 (docs): README.md public/SEO (title "a RustPress plugin", badges mzrikaz/rpshop-payhere, Requirements RustPress 0.1.36 + RP Shop 0.8.0, Installation, Settings, FAQ), plugin.json description, CHANGELOG.md added. No code change.
 - 0.4.4: icon.png replaced with the owner's 256x256 PayHere logo (sharp at the directory's 256 px). No code change.
 - 0.4.3 (owner 2026-12-18): directory icon is now icon.png, the PayHere logo the owner supplied (128x128; the directory crops/resizes to 256 WebP); icon.svg (Lucide) removed with its ISC notice. LICENSE and README say the logo is PayHere's trademark, outside the MIT licence. No code change.
 - 0.4.2 (directory listing): README.md (owner-facing: features, setup, privacy, stored data, permissions, FAQ), LICENSE (MIT + Lucide ISC notice), icon.svg (Lucide credit-card on #1f3a34, family style as rp-shop), screenshot.webp (checkout with PayHere selected). No code change. check_project still reports the stale installed lib/config.js (hidden from agents, unused since 0.3.1): the owner checks the Publish file list for it.
